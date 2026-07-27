@@ -10,6 +10,8 @@ prior. The prior has two parts: source-hospital architectures retrieved by task
 similarity (Layer 1), and an architecture-effects prior fit by a mixed-effect
 meta-regression over source-hospital results (Layer 2).
 
+![ATHENA framework](assets/study_workflow.jpg)
+
 ## Setup
 
 ```
